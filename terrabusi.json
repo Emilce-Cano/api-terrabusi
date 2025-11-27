@@ -1,0 +1,99 @@
+{
+  "empresa": "Terrabusi",
+  "ciudadOrigen": "buenos aires",
+  "direccion": "Av. siempre viava 123",
+  "correo": "terrabusi@terrabusi.com",
+  "inauguracion": "1911-05-15",
+  "productos": [
+    {
+      "id": "1",
+      "productos": "galletas oreos",
+      "sabor": "chocolate",
+      "peso": [
+        "150g",
+        "300g"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina_de_trigo": true,
+          "azucar": true,
+          "aceite:vegetal": true
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "productos": "galletas oreos",
+      "sabor": "chocolate",
+      "peso": [
+        "150g",
+        "300g"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina_de_trigo": true,
+          "azucar": true,
+          "aceite:vegetal": true
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "productos": "galletas oreos",
+      "sabor": "chocolate",
+      "peso": [
+        "150g",
+        "300g"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina_de_trigo": true,
+          "azucar": true,
+          "aceite:vegetal": true
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "productos": "galletas oreos",
+      "sabor": "chocolate",
+      "peso": [
+        "150g",
+        "300g"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina_de_trigo": true,
+          "azucar": true,
+          "aceite:vegetal": true
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "productos": "galletas oreos",
+      "sabor": "chocolate",
+      "peso": [
+        "150g",
+        "300g"
+      ],
+      "vencimiento": "2025-12-31",
+      "tacc": true,
+      "ingredientes": [
+        {
+          "harina_de_trigo": true,
+          "azucar": true,
+          "aceite:vegetal": true
+        }
+      ]
+    }
+  ]
+}

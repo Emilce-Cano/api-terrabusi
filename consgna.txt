@@ -1,0 +1,30 @@
+EL FORMATO JASON CON LA EXTENSON .json(permite valores explicitos)
+
+Crea un codigo comenzando con algun formatoelegido (json-xml),
+y traducirlo al formato que no se haya elegido.+
+
+Story Telling: Terrabusi
+
+Necesitamos una marca que contenga como minimo 5 marcas asociadas a la empresa "Terrabusi". Solicitamos que los datos minimos sean los siguientes:
+1- Producto: valor,
+2- Sabor: valor,
+3- Peso: [paquete chico, paquete grande],
+4- Vencimento: valor,
+5- TACC: valor ,
+6- ingedientes [{
+    clave:valor,
+    clave:valor,
+    clave:valor,
+    clave:valor,
+    clave:valor
+}
+]
+7- Precio: valor
+
+Por otra parte necesitamos que la empresa se sepa lo siguiente:
+
+1- Ciudad origen: valor,
+2- Direccion: valor,
+3- correo: valor,
+4- Telefono: valor,
+5- inauguracion: valor
